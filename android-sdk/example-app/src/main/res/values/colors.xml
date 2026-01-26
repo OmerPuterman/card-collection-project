@@ -6,8 +6,8 @@
     <color name="card_dark">#2C2C2C</color>
 
     <!-- Accent Colors -->
-    <color name="accent_green">#A4FF00</color>
-    <color name="accent_green_light">#C8FF66</color>
+    <color name="accent_green">#00FFFB</color>
+    <color name="accent_green_light">#97D9F2</color>
     <color name="accent_red">#FF4466</color>
 
     <!-- Text Colors -->
@@ -16,8 +16,8 @@
     <color name="text_hint">#707070</color>
 
     <!-- Chart Colors -->
-    <color name="chart_green">#4CAF50</color>
-    <color name="chart_red">#F44336</color>
+    <color name="chart_green">#2061FF</color>
+    <color name="chart_red">#F8B80D</color>
     <color name="chart_purple">#9C27B0</color>
 
     <!-- Status Colors -->

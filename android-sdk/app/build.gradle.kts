@@ -68,7 +68,7 @@ afterEvaluate {
         publications {
             create<MavenPublication>("release") {
                 from(components["release"])
-                groupId = "com.github.yourusername"
+                groupId = "com.github.OmerPuterman"
                 artifactId = "card-collection-sdk"
                 version = "1.0.0"
             }
